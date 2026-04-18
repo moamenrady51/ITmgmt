@@ -1,0 +1,8 @@
+[phases.setup]
+nixpkgsArchive = "ba633352932f7902ef49704259b32e0300a7587f"
+
+[phases.build]
+cmds = ["cd backend && npm install"]
+
+[phases.start]
+cmd = "cd backend && node server.js"
